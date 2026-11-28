@@ -15,8 +15,8 @@ operators, often on the same project. When any of that work is done with AI assi
 things have to be true:
 
 1. **A human reviewed it and stands behind it.** AI output that nobody checked is not a result.
-2. **There is a record of what AI did.** That record is `ai/ai_usage_log.md`, and it is written
-   as the work happens.
+2. **There is a record of what AI did.** That record is the AI usage log, one file per
+   pull request under `ai/log/`, and it is written as the work happens.
 3. **Published outputs say so.** Papers, posters, and software releases disclose AI use.
 
 This template makes all three the default rather than something you have to remember.
@@ -69,7 +69,7 @@ deleting it: it makes the file look like it was reviewed when it was not.
 ### 5. Make your first commit
 
 Run `/commit` inside Claude Code. It will ask what the session was for, draft a log entry, show
-it to you for confirmation, append it to `ai/ai_usage_log.md`, and commit. This first commit seeds
+it to you for confirmation, add it to the branch's own log file under `ai/log/`, and commit. This first commit seeds
 `main`, so it will ask before pushing it. Every commit after that goes on a feature branch:
 `/commit` pushes the branch and opens a pull request for review. When you have reviewed it,
 click **Ready for review** at the bottom of the PR, then merge.

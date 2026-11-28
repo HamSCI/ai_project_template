@@ -54,7 +54,9 @@ directories to match the project. The scaffold provides:
 │       └── python-code.md        ← delete if no Python
 ├── .github/ISSUE_TEMPLATE/
 ├── ai/
-│   └── ai_usage_log.md           ← mandatory AI session log
+│   ├── log/<year>/<date>_<branch>.md ← mandatory AI session log: one file per pull request
+│   ├── ai_usage_log.md           ← log header and policy; entries made before per-PR files
+│   └── show_log.py               ← prints the whole log in time order
 ├── docs/
 │   └── GETTING_STARTED.md        ← delete once the project is running
 └── {{PROJECT-SPECIFIC FOLDERS}}  ← e.g. manuscript/, src/, notes/, posters/, data/
@@ -141,6 +143,7 @@ to the template in the same session.
 
 ## AI Governance
 
-Every substantive AI session is logged in `ai/ai_usage_log.md` **before** the work is committed.
+Every substantive AI session is logged **before** the work is committed, in the branch's own file
+under `ai/log/`.
 Use `/commit`, which enforces the ordering. The full policy stack is in
 `.claude/rules/ai-governance.md`, which is imported above.

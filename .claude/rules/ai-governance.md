@@ -39,8 +39,8 @@ acknowledgment-as-contributor lines, CRediT statements, and `CITATION.cff` autho
 **Never submit restricted material to an AI tool.** See `.claude/rules/hamsci-data.md` for what
 counts as restricted in a HamSCI context, including the handling of operator personal data.
 
-**Log before you commit.** Every substantive AI session is recorded in `ai/ai_usage_log.md`
-before the work is committed. See the logging requirements below.
+**Log before you commit.** Every substantive AI session is recorded in the AI usage log, in the
+branch's own file under `ai/log/`, before the work is committed. See the logging requirements below.
 
 **Disclose AI use in published outputs.** Any manuscript, poster, presentation, or software
 release whose content was produced or substantially shaped with AI assistance says so, naming
@@ -107,7 +107,10 @@ collaborator, and is subject to **their** institutional and funder policies as w
 
 ## AI Usage Logging Requirements
 
-**Every substantive AI session is logged in `ai/ai_usage_log.md` before the work is committed.**
+**Every substantive AI session is logged before the work is committed**, in the branch's own file,
+`ai/log/<year>/<YYYY-MM-DD>_<branch>.md` (one file per pull request, so that open pull requests
+never conflict over the log). `ai/ai_usage_log.md` keeps the log's header and any entries made
+before the per-PR files; `python3 ai/show_log.py` prints the whole log in time order.
 
 Each entry must include:
 

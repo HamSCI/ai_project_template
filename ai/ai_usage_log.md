@@ -26,9 +26,14 @@ command produces this format and appends it in the right order.
 
 ---
 
-<!-- Append new entries below this line, newest at the bottom.
-     On instantiating a new project from this template, delete every entry below:
-     they belong to the template's own development, not to your project. -->
+**Where entries go.** Each pull request keeps its own log file,
+`ai/log/<year>/<YYYY-MM-DD>_<branch>.md`, so that open pull requests never conflict over the log.
+This file holds the log's header and the entries made before per-PR files; add nothing below.
+`python3 ai/show_log.py` prints the whole log in time order.
+
+<!-- Entries made before per-PR log files. Do not append here.
+     On instantiating a new project from this template, delete every entry below and the ai/log/
+     folder: they belong to the template's own development, not to your project. -->
 
 ## [2026-09-22 20:43 UTC]
 - **Tool**: Claude (Anthropic), claude-opus-5
